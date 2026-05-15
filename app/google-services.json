@@ -1,0 +1,69 @@
+{
+  "project_info": {
+    "project_number": "154238219154",
+    "firebase_url": "https://smartfarm-1c768-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "smartfarm-1c768",
+    "storage_bucket": "smartfarm-1c768.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:154238219154:android:b8332c4a9349d6e5fbc74b",
+        "android_client_info": {
+          "package_name": "com.example.smartfarm"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "154238219154-j30163hnn0qnunfuf4l885fmfbemafck.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZrpqHkbBwY-zRgpHdIaneyiBO0NPEUK4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "154238219154-j30163hnn0qnunfuf4l885fmfbemafck.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:154238219154:android:d28bcafe450e5116fbc74b",
+        "android_client_info": {
+          "package_name": "com.example.smartfarmapp2"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "154238219154-j30163hnn0qnunfuf4l885fmfbemafck.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZrpqHkbBwY-zRgpHdIaneyiBO0NPEUK4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "154238219154-j30163hnn0qnunfuf4l885fmfbemafck.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

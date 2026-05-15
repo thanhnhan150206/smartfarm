@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "952768154986",
+    "project_id": "smartfarmapp-65ac8",
+    "storage_bucket": "smartfarmapp-65ac8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:952768154986:android:5783ab89cc179c323ba913",
+        "android_client_info": {
+          "package_name": "com.example.smartfarmapp2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAsUkPs80YXVn_T5NoR3KEniPe82JI6o-o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
